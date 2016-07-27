@@ -65,7 +65,7 @@ cp blazegraph_conf/blazegraph_init /etc/init.d/blazegraph
 ```
 ```
 cd /usr/share/tomcat-blzg/webapps
-wget https://sourceforge.net/projects/bigdata/files/bigdata/2.1.1/blazegraph.war/download -O blazegraph.war
+wget https://sourceforge.net/projects/bigdata/files/bigdata/2.1.0/blazegraph.war/download -O blazegraph.war
 chown -R blazegraph:blazegraph /usr/share/tomcat-blzg
 chown -R blazegraph:blazegraph /var/bigdata
 chown -R blazegraph:blazegraph /etc/bigdata
